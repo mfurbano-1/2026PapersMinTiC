@@ -1,0 +1,4 @@
+BASES DE DATOS - GLOBAL INNOVATION INDEX
+
+Este directorio contiene las bases de datos oficiales
+del Global Innovation Index (GII), ediciones 2021-2025.

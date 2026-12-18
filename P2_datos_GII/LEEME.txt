@@ -2,3 +2,16 @@ BASES DE DATOS - GLOBAL INNOVATION INDEX
 
 Este directorio contiene las bases de datos oficiales
 del Global Innovation Index (GII), ediciones 2021-2025.
+
+AÑO	FECHA DE CONSULTA	 FUENTE OFICIAL
+
+2025	 17/12/2026	     https://www.wipo.int/publications/en/details.jsp?id=4807
+
+2024	 17/12/2026	     https://www.wipo.int/publications/en/details.jsp?id=4756
+
+2023	 17/12/2026	     https://www.wipo.int/publications/en/details.jsp?id=4679
+
+2022	 17/12/2026	     https://www.wipo.int/publications/en/details.jsp?id=4622
+
+2021	 17/12/2026	      https://www.wipo.int/publications/en/details.jsp?id=4560
+
